@@ -106,7 +106,7 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-23" value="客户是否同意技术员现场&lt;div&gt;解决或指导工厂如何处理&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="rLBJ8vvL1jij8Q1psA_p-0" vertex="1">
           <mxGeometry x="180.0025043478261" y="577.5" width="187.50260869565219" height="87.5" as="geometry" />
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-28" value="客户根据解决方案自行解决" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" parent="rLBJ8vvL1jij8Q1psA_p-0" vertex="1">
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-28" value="现场处理" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" parent="rLBJ8vvL1jij8Q1psA_p-0" vertex="1">
           <mxGeometry x="456.25634782608694" y="602.5" width="200.00278260869564" height="37.5" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="rLBJ8vvL1jij8Q1psA_p-0" source="TiRoFpmeMKdJUmcPUfkd-33" target="TiRoFpmeMKdJUmcPUfkd-36" edge="1">
