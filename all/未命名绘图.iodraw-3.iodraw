@@ -133,6 +133,11 @@
             <mxPoint x="560.0000000000002" y="645.0000000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-35" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="TiRoFpmeMKdJUmcPUfkd-34">
+          <mxGeometry x="-0.1922" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-33" value="是否能够现场处理" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="347.5" y="620" width="133" height="50" as="geometry" />
         </mxCell>
