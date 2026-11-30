@@ -100,7 +100,7 @@
           <mxGeometry x="560" y="435" width="130" height="30" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-23" value="是否能够提供解决方案给客户自行" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="354" y="562" width="120" height="78" as="geometry" />
+          <mxGeometry x="320" y="550" width="220" height="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
