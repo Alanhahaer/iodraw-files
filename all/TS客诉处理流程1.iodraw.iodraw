@@ -204,7 +204,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-19" value="Is the problem solvable&lt;div&gt;with confidence&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-19" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Is the problem solvable&lt;div&gt;with confidence&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="220.00264347826086" y="506.49999999999994" width="166.25231304347824" height="75" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-20" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-11" target="byuN2z7AG-e_5eYTgr6K-13">
@@ -238,7 +238,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-26" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Does the customer agree that the&lt;div&gt;technician resolves it on site or guides the factory on handling?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="173.75" y="615" width="260" height="112.5" as="geometry" />
+          <mxGeometry x="173.75" y="615" width="260" height="125" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-27" value="现场处理" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
           <mxGeometry x="486.25634782608694" y="652.5" width="200.00278260869564" height="37.5" as="geometry" />
