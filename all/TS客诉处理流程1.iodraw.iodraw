@@ -238,6 +238,14 @@
             <mxPoint x="317.2203691275168" y="771.502973760933" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="fYVzo4ilvAvboUbpqVFD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="Ir0cHu8v-N2AeZ0o-4V_-1" source="byuN2z7AG-e_5eYTgr6K-26" target="byuN2z7AG-e_5eYTgr6K-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fYVzo4ilvAvboUbpqVFD-2" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="fYVzo4ilvAvboUbpqVFD-1">
+          <mxGeometry x="-0.1313" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-26" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Does the customer agree that the&lt;/span&gt;&lt;/div&gt;&lt;div&gt;technician resolves it on site or guides the factory on handling?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="Ir0cHu8v-N2AeZ0o-4V_-1">
           <mxGeometry x="178.18305369127515" y="581.3437900874635" width="276.0746308724832" height="124.96174927113702" as="geometry" />
         </mxCell>
