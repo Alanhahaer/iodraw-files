@@ -65,7 +65,10 @@
           <mxGeometry x="10" y="10" width="230" height="60" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-13" value="协商解决" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="357" y="460" width="114" height="30" as="geometry" />
+          <mxGeometry x="349" y="570" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-14" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="363" y="390" width="80" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
