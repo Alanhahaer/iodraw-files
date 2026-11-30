@@ -61,7 +61,7 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-10" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-9">
           <mxGeometry width="250" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-11" value="&lt;div&gt;1、 油边操作方式&lt;/div&gt;2、 使用工具&lt;div&gt;3、 温度、湿度&lt;/div&gt;&lt;div&gt;4、 物料&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-9">
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-11" value="&lt;div&gt;1、 油边操作方式&lt;/div&gt;2、 使用工具&lt;div&gt;3、 温度、湿度&lt;/div&gt;&lt;div&gt;4、 物料&lt;/div&gt;&lt;div&gt;5、 产品储存&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-9">
           <mxGeometry x="10" y="10" width="230" height="50" as="geometry" />
         </mxCell>
       </root>
