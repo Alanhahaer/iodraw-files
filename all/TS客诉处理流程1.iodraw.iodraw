@@ -228,6 +228,11 @@
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-35" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="byuN2z7AG-e_5eYTgr6K-22">
           <mxGeometry x="-0.1285" y="-3" relative="1" as="geometry">
+            <mxPoint y="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-36" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="byuN2z7AG-e_5eYTgr6K-22">
+          <mxGeometry x="-0.2055" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
