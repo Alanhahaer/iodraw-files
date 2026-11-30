@@ -208,7 +208,7 @@
             <mxPoint x="473.7561739130434" y="332.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-21" value="及时反馈给业务" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-21" value="Timely feedback to the sales" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
           <mxGeometry x="486.25634782608694" y="525.25" width="200.00278260869564" height="37.5" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-26" target="byuN2z7AG-e_5eYTgr6K-27">
