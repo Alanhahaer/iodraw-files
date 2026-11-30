@@ -249,7 +249,7 @@
         <mxCell id="byuN2z7AG-e_5eYTgr6K-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-29" target="byuN2z7AG-e_5eYTgr6K-30">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-29" value="Bring back to the company for processing, and inform the business and production teams of the cause" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-29" value="Bring back to the company for processing, and inform the sales and production teams of the cause" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
           <mxGeometry x="203.75" y="790" width="200" height="70" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-30" value="Follow up on return goods processing and resolution" style="whiteSpace=wrap;html=1;rounded=1;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
