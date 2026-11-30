@@ -28,7 +28,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-7" value="找联系人" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="363" y="230" width="100" height="30" as="geometry" />
+          <mxGeometry x="350" y="230" width="113" height="30" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="TiRoFpmeMKdJUmcPUfkd-8" target="TiRoFpmeMKdJUmcPUfkd-14">
           <mxGeometry relative="1" as="geometry" />
