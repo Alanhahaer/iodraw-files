@@ -253,7 +253,7 @@
           <mxGeometry x="203.75" y="790" width="200" height="70" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-30" value="Follow up on return goods processing and resolution" style="whiteSpace=wrap;html=1;rounded=1;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="1">
-          <mxGeometry x="204.85" y="890" width="196.56" height="37.5" as="geometry" />
+          <mxGeometry x="206.18" y="900" width="195.15" height="37.5" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-31" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.404;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-2" target="byuN2z7AG-e_5eYTgr6K-6">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
