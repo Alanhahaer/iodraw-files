@@ -99,8 +99,8 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-19" value="及时反馈业务" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;arcSize=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="560" y="435" width="130" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-23" value="是否能够提供解决方案给客户自行" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="320" y="550" width="220" height="90" as="geometry" />
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-23" value="是否能够提供解决方案&lt;div&gt;给客户自行处理&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="320" y="570" width="220" height="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
