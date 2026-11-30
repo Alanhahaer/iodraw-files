@@ -155,7 +155,7 @@
         <mxCell id="byuN2z7AG-e_5eYTgr6K-6" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" vertex="1" parent="byuN2z7AG-e_5eYTgr6K-5">
           <mxGeometry width="312.5043478260869" height="100.00000000000001" as="geometry" />
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-7" value="&lt;div&gt;1、问题类型&lt;/div&gt;2、产品类型（盒油 / 锥子油 / 排版油）&lt;div&gt;3、产品型号、颜色、生产批号&lt;/div&gt;&lt;div&gt;4、联系方式&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="byuN2z7AG-e_5eYTgr6K-5">
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-7" value="&lt;div&gt;1、Issue type&lt;/div&gt;2、Product type ( High / regular / low viscosity ）&lt;div&gt;3、Product name、Batch no.&lt;/div&gt;&lt;div&gt;4、Client&#39;s contact information&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="byuN2z7AG-e_5eYTgr6K-5">
           <mxGeometry x="12.500173913043477" y="12.500000000000002" width="287.50399999999996" height="62.5" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-9" target="byuN2z7AG-e_5eYTgr6K-11">
