@@ -199,7 +199,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-19" value="是否有把握解决" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-19" value="Is the problem solvable&lt;div&gt;with confidence&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="220.00264347826086" y="506.49999999999994" width="166.25231304347824" height="75" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-20" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="byuN2z7AG-e_5eYTgr6K-11" target="byuN2z7AG-e_5eYTgr6K-13">
