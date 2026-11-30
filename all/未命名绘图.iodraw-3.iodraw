@@ -34,8 +34,8 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-1" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="240" y="50" width="220" height="120" as="geometry" />
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-2" value="1、油的类型（生产）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="240" y="230" width="180" height="30" as="geometry" />
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-2" value="1、油的类型（盒油 / 锥子油 / 排版油）" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="240" y="200" width="220" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
