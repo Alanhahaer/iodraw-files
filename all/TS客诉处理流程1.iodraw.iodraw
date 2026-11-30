@@ -113,7 +113,7 @@
           <mxGeometry x="210.0025043478261" y="760" width="187.50260869565219" height="37.5" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-41" value="跟进处理" style="whiteSpace=wrap;html=1;rounded=1;glass=0;strokeWidth=1;shadow=0;arcSize=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
-          <mxGeometry x="210.0025043478261" y="842.5" width="187.50260869565219" height="37.5" as="geometry" />
+          <mxGeometry x="210.0025043478261" y="830" width="187.50260869565219" height="37.5" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-44" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.404;entryDx=0;entryDy=0;entryPerimeter=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-3" target="TiRoFpmeMKdJUmcPUfkd-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -122,7 +122,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-46" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
-          <mxGeometry x="145" y="287.5" width="25" height="525" as="geometry" />
+          <mxGeometry x="145" y="287.5" width="25" height="472.5" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-47" value="倾听客户诉求，&lt;div&gt;但不做承诺&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
           <mxGeometry x="60" y="537.5" width="110" height="40" as="geometry" />
