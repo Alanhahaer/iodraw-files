@@ -109,7 +109,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-27" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="TiRoFpmeMKdJUmcPUfkd-24">
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-27" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="TiRoFpmeMKdJUmcPUfkd-24">
           <mxGeometry x="-0.2057" y="-2" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
