@@ -49,6 +49,9 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-2" value="&lt;div&gt;1、 问题类型&lt;/div&gt;2、产品类型（盒油 / 锥子油 / 排版油）&lt;div&gt;3、产品型号、颜色、生产批号、生产日期&lt;/div&gt;&lt;div&gt;4、联系方式&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-6">
           <mxGeometry x="10" y="10" width="230" height="50" as="geometry" />
         </mxCell>
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-7" value="技术支援部到客户现场" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="370" y="210" width="130" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
