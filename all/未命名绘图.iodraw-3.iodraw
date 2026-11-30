@@ -67,9 +67,6 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-11" value="&lt;div&gt;1、 油边操作方式&lt;/div&gt;2、 使用工具&lt;div&gt;3、 环境的温度、湿度&lt;/div&gt;&lt;div&gt;4、 物料&lt;/div&gt;&lt;div&gt;5、 产品储存&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-9">
           <mxGeometry x="10" y="10" width="230" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-13" value="和客户协解决" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="357" y="555" width="114" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="TiRoFpmeMKdJUmcPUfkd-14" target="TiRoFpmeMKdJUmcPUfkd-19">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="550" y="450" as="targetPoint" />
@@ -80,9 +77,9 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TiRoFpmeMKdJUmcPUfkd-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="TiRoFpmeMKdJUmcPUfkd-14" target="TiRoFpmeMKdJUmcPUfkd-13">
+        <mxCell id="TiRoFpmeMKdJUmcPUfkd-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="TiRoFpmeMKdJUmcPUfkd-14">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="413.2962962962961" y="530" as="targetPoint" />
+            <mxPoint x="413.99999999999955" y="555" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-21" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="TiRoFpmeMKdJUmcPUfkd-20">
@@ -103,7 +100,7 @@
           <mxGeometry x="560" y="435" width="130" height="30" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-23" value="客户是否同意" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="540" y="530" width="120" height="45" as="geometry" />
+          <mxGeometry x="354" y="562" width="120" height="45" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
