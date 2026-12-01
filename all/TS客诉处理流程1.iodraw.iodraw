@@ -134,7 +134,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="l68SAYFtXfh_7g9mk709" name="英文">
-    <mxGraphModel dx="2904" dy="1420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1708" dy="835" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -180,7 +180,7 @@
           <mxGeometry width="320" height="152.13" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-14" value="&lt;ol&gt;&lt;li&gt;Edge paint operation process&lt;/li&gt;&lt;li&gt;Tools used&lt;/li&gt;&lt;li&gt;Ambient temperature and humidity&lt;/li&gt;&lt;li&gt;Materials&lt;/li&gt;&lt;li&gt;Product storage conditions&lt;/li&gt;&lt;li&gt;Whether the edge paint is supplied by our company&lt;/li&gt;&lt;/ol&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="byuN2z7AG-e_5eYTgr6K-12" vertex="1">
-          <mxGeometry x="-9.96" y="6.52" width="329.96" height="101.41" as="geometry" />
+          <mxGeometry x="-21.28" y="6.52" width="329.96" height="101.41" as="geometry" />
         </mxCell>
         <mxCell id="-gUAy4A35iDZWc91Hfz0-1" value="Take photos for documentation" style="text;whiteSpace=wrap;fontStyle=1" vertex="1" parent="byuN2z7AG-e_5eYTgr6K-12">
           <mxGeometry x="218.72" y="28.129999999999995" width="100.22" height="40" as="geometry" />
