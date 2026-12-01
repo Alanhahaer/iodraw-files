@@ -134,7 +134,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="l68SAYFtXfh_7g9mk709" name="英文">
-    <mxGraphModel dx="1708" dy="835" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2904" dy="1420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -156,7 +156,7 @@
           <mxGeometry x="507.91824994455783" y="70" width="331.82508643128097" height="108.66239067055393" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-6" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" parent="byuN2z7AG-e_5eYTgr6K-5" vertex="1">
-          <mxGeometry width="310" height="108.66" as="geometry" />
+          <mxGeometry width="300" height="108.66" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-7" value="&lt;div&gt;1. Issue type&lt;/div&gt;2. Product type ( High / regular / low viscosity ）&lt;div&gt;3. Product name、Batch no.&lt;/div&gt;&lt;div&gt;4. Client&#39;s contact information&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="byuN2z7AG-e_5eYTgr6K-5" vertex="1">
           <mxGeometry x="13.27" y="10.87" width="266.73" height="67.91" as="geometry" />
