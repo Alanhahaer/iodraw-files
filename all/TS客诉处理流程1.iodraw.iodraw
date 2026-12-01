@@ -264,6 +264,9 @@
         <mxCell id="byuN2z7AG-e_5eYTgr6K-33" value="&lt;div&gt;For the requests raised by customers,&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;the technician is solely responsible for&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;receiving and conveying the information&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;to the business,&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;no promises&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
           <mxGeometry x="-72.55" y="529.1968804664724" width="240" height="70" as="geometry" />
         </mxCell>
+        <mxCell id="-gUAy4A35iDZWc91Hfz0-1" value="Take photos for documentation" style="text;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="830" y="270" width="130" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
