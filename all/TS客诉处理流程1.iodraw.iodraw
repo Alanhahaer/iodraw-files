@@ -261,8 +261,8 @@
         <mxCell id="byuN2z7AG-e_5eYTgr6K-32" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="167.45000000000002" y="286.93" width="20.73" height="554.53" as="geometry" />
         </mxCell>
-        <mxCell id="byuN2z7AG-e_5eYTgr6K-33" value="&lt;div&gt;For the requests raised by customers,&lt;/div&gt;&lt;div&gt;The technician is solely responsible for receiving and conveying the information to the business,&lt;/div&gt;&lt;div&gt;No promises&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-172.55" y="533.8168804664723" width="530" height="60" as="geometry" />
+        <mxCell id="byuN2z7AG-e_5eYTgr6K-33" value="&lt;div&gt;For the requests raised by customers,&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;the technician is solely responsible for receiving and conveying the information to the business,&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;no promises&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="-490" y="443.0368804664723" width="800" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
