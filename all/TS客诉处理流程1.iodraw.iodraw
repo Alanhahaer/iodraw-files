@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17" pages="2">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="中文">
-    <mxGraphModel dx="2901" dy="1014" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1828" dy="490" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -19,13 +19,13 @@
           <mxGeometry x="194.23811664061697" y="192.19047619047618" width="186.38827180288715" height="44.76190476190476" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-6" value="" style="group" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1" connectable="0">
-          <mxGeometry x="441.56101576367865" y="40" width="358.4389842363214" height="119.3650793650794" as="geometry" />
+          <mxGeometry x="441.56" y="40" width="248.44" height="119.37" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-1" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" parent="TiRoFpmeMKdJUmcPUfkd-6" vertex="1">
-          <mxGeometry width="358.4389842363214" height="119.3650793650794" as="geometry" />
+          <mxGeometry width="248.44000000000003" height="119.37" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-2" value="&lt;div&gt;1、问题类型&lt;/div&gt;2、产品类型（盒油 / 锥子油 / 排版油）&lt;div&gt;3、产品型号、颜色、生产批号&lt;/div&gt;&lt;div&gt;4、联系方式&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="TiRoFpmeMKdJUmcPUfkd-6" vertex="1">
-          <mxGeometry x="14.337559369452855" y="14.920634920634924" width="329.7638654974156" height="74.60317460317461" as="geometry" />
+          <mxGeometry x="9.9376" y="14.92125" width="228.56479999999996" height="74.60624999999999" as="geometry" />
         </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="TiRoFpmeMKdJUmcPUfkd-7" target="TiRoFpmeMKdJUmcPUfkd-8" edge="1">
           <mxGeometry relative="1" as="geometry" />
