@@ -177,13 +177,13 @@
           <mxGeometry x="501.2758389261746" y="356.86871137026236" width="339.7841610738255" height="152.13" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-13" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" parent="byuN2z7AG-e_5eYTgr6K-12" vertex="1">
-          <mxGeometry width="320" height="152.13" as="geometry" />
+          <mxGeometry width="310" height="152.13" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-14" value="&lt;ol&gt;&lt;li&gt;Edge paint operation process&lt;/li&gt;&lt;li&gt;Tools used&lt;/li&gt;&lt;li&gt;Ambient temperature and humidity&lt;/li&gt;&lt;li&gt;Materials&lt;/li&gt;&lt;li&gt;Product storage conditions&lt;/li&gt;&lt;li&gt;Whether the edge paint is supplied by our company&lt;/li&gt;&lt;/ol&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="byuN2z7AG-e_5eYTgr6K-12" vertex="1">
           <mxGeometry x="-21.28" y="6.52" width="329.96" height="101.41" as="geometry" />
         </mxCell>
         <mxCell id="-gUAy4A35iDZWc91Hfz0-1" value="Take photos for documentation" style="text;whiteSpace=wrap;fontStyle=1" vertex="1" parent="byuN2z7AG-e_5eYTgr6K-12">
-          <mxGeometry x="218.72" y="28.129999999999995" width="100.22" height="40" as="geometry" />
+          <mxGeometry x="208.72" y="28.129999999999995" width="100.22" height="40" as="geometry" />
         </mxCell>
         <mxCell id="byuN2z7AG-e_5eYTgr6K-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="byuN2z7AG-e_5eYTgr6K-19" target="byuN2z7AG-e_5eYTgr6K-21" edge="1">
           <mxGeometry relative="1" as="geometry">
