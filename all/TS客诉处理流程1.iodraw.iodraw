@@ -51,6 +51,9 @@
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-11" value="&lt;div&gt;1、 油边操作方式&lt;/div&gt;2、 使用工具&lt;div&gt;3、 环境的温度、湿度&lt;/div&gt;&lt;div&gt;4、 物料&lt;/div&gt;&lt;div&gt;5、 产品储存&lt;/div&gt;&lt;div&gt;6、 是否为我司边油&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="TiRoFpmeMKdJUmcPUfkd-9" vertex="1">
           <mxGeometry x="14.337559369452855" y="14.920634920634924" width="329.7638654974156" height="89.52380952380952" as="geometry" />
         </mxCell>
+        <mxCell id="aP1agjxwgcM1z89MyOKg-0" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="TiRoFpmeMKdJUmcPUfkd-9">
+          <mxGeometry x="226.43898423632135" y="38.76190476190476" width="60" height="30" as="geometry" />
+        </mxCell>
         <mxCell id="TiRoFpmeMKdJUmcPUfkd-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="buLq9_-rL9MVeokS2IOJ-0" source="TiRoFpmeMKdJUmcPUfkd-14" target="TiRoFpmeMKdJUmcPUfkd-19" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="474.57369387203715" y="553.8539682539683" as="targetPoint" />
